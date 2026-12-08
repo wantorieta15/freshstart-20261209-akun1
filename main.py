@@ -12,7 +12,7 @@ the rest go. Fresh: no journeys, chapters, or silver linings.
 
 import os
 
-ENTRY = "Pack one bag tonight, keep only what matters, and tell three friends your plan before Friday."
+ENTRY = "Pack one bag by 9 tonight, keep only what matters, and text three friends your plan before Friday."
 
 
 def main():
